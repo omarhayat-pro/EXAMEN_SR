@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask App - Accueil</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Application Flask</h1>
+            <p>Page d'accueil affichant les données de l'API</p>
+        </header>
+        
+        <main>
+            <section class="api-status">
+                <h2>Statut de l'API</h2>
+                <div id="api-status" class="status-loading">Chargement...</div>
+            </section>
+            
+            <section class="data-section">
+                <h2>Utilisateurs</h2>
+                <div id="users-container" class="data-container">
+                    <p>Chargement des utilisateurs...</p>
+                </div>
+            </section>
+            
+            <section class="data-section">
+                <h2>Produits</h2>
+                <div id="products-container" class="data-container">
+                    <p>Chargement des produits...</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 Flask App. Tous droits réservés.</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

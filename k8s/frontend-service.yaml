@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: flask-frontend-service
+  namespace: flask-app
+  labels:
+    app: flask-frontend
+spec:
+  selector:
+    app: flask-frontend
+  ports:
+  - port: 80
+    targetPort: 80
+    protocol: TCP
+  type: NodePort
